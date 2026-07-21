@@ -1,0 +1,10 @@
+programus/*
+!programus/*.c
+
+backjun/*
+!backjun/*.c
+
+*.o
+*.out
+tempCodeRunnerFile*
+.DS_Store
